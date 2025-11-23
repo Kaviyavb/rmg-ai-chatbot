@@ -1,0 +1,211 @@
+
+
+/* Root container */
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #0b0c2a, #1a1a2e, #2c2c54);
+  overflow: hidden;
+}
+
+.chat-container {
+  
+  width: 90%;
+  margin: 20px auto;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  flex-direction: column;
+  height: 90vh;
+  background: linear-gradient(135deg, #1a1a2e, #162447, #1f4068);
+  border-radius: 20px;
+  padding: 15px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.5);
+  color: #fff;
+}
+
+/* Title */
+.title {
+  text-align: center;
+  font-size: 1.6rem;
+  margin-bottom: 10px;
+  color: #d8b4fe; /* light purple */
+  text-shadow: 1px 1px 6px rgba(0,0,0,0.5);
+}
+
+/* Chat box */
+.chat-box {
+  flex: 1;
+  padding: 15px;
+  overflow-y: auto;
+  border-radius: 15px;
+  background: linear-gradient(to bottom, #0f0c29, #302b63, #24243e);
+  box-shadow: inset 0 0 10px rgba(255,255,255,0.05);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* Input area */
+.input-area {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.input-area input {
+  flex: 1;
+  padding: 12px;
+  font-size: 1rem;
+  border-radius: 12px;
+  border: none;
+  outline: none;
+  background-color: #1a1a2e;
+  color: #fff;
+  box-shadow: 0 0 10px rgba(106,90,205,0.5);
+}
+
+.input-area input::placeholder {
+  color: #aaa;
+}
+
+.input-area button {
+  padding: 12px 20px;
+  font-size: 1rem;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  background: linear-gradient(45deg, #9d50bb, #6e48aa);
+  color: #fff;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
+
+.input-area button:hover {
+  background: linear-gradient(45deg, #6e48aa, #9d50bb);
+}
+
+/* Messages */
+.message {
+  padding: 12px 15px;
+  margin: 5px 0;
+  border-radius: 20px;
+  max-width: 75%;
+  word-wrap: break-word;
+  font-size: 14px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+/* User bubble */
+.user-msg {
+  background: linear-gradient(135deg, #7b2ff7, #f107a3);
+  color: rgb(14, 12, 12);
+  margin-left: auto;
+  text-align: right;
+  box-shadow: 0 2px 12px rgba(123,47,247,0.5);
+}
+
+/* Bot bubble */
+.bot-msg {
+  /* background: linear-gradient(135deg, #00d2ff, #3a7bd5); */
+  background: rgba(209, 202, 217, 0.4);
+  color: rgb(32, 30, 30);
+  margin-right: auto;
+  text-align: left;
+  box-shadow: 0 2px 12px rgba(58,123,213,0.5);
+}
+
+/* Loading */
+.loading {
+  font-style: italic;
+  color: #aaa;
+  margin: 5px 0;
+}
+
+/* Employee Cards */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 15px;
+  width: 100%;
+  margin-top: 10px;
+}
+
+/* Employee Cards with translucent shuttle color */
+.employee-card {
+  background: rgba(209, 202, 217, 0.4); /* translucent purple/pastel */
+  border-radius: 15px;
+  padding: 15px;
+  color: #fff;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  transition: 0.3s ease-in-out;
+  backdrop-filter: blur(6px); /* adds glassy effect */
+  border: 1px solid rgba(255, 255, 255, 0.2); /* subtle border */
+}
+
+.employee-card:hover {
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+/* Profile circle */
+.profile-circle {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #a18cd1, #fbc2eb); /* pastel shuttle */
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  margin: 0 auto 12px auto;
+  font-size: 20px;
+  box-shadow: 0 0 8px rgba(255, 251, 251, 0.603);
+}
+
+/* Text inside the card: key strong and left aligned */
+.employee-card p {
+  margin: 5px 0;
+  font-size: 14px;
+  color: #ebe2e2;
+  display: flex;
+  justify-content: flex-start;
+}
+
+.employee-card p strong {
+  margin-right: 5px;
+  color: #32094de4;
+  flex-shrink: 0;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .chat-container {
+    max-width: 95%;
+  }
+
+  .chat-box {
+    height: 60vh;
+  }
+
+  .employee-card {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .chat-box {
+    height: 50vh;
+  }
+
+  .input-area {
+    flex-direction: column;
+  }
+
+  .input-area input,
+  .input-area button {
+    width: 100%;
+  }
+}

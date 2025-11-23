@@ -1,0 +1,101 @@
+emp_id,name,practice,role,primary_skill,secondary_skill,skills,ideal_skills,skill_level,assessment_score,status,current_project
+E001,Purna R,Application Engineering,Full Stack Engineer,React,Node.js,"React,Node.js,Java","React,Node.js,Java",Advanced,82,Project,Project A
+E002,Anitha K,Data Engineering,Data Engineer,Python,SQL,"Python,SQL,Airflow","Python,SQL,Spark,Airflow",Intermediate,55,Project,Project B
+E003,Karthik M,Cognitive Tech,ML Engineer,Python,ML,"Python,ML,TensorFlow","Python,ML,TensorFlow",Beginner,35,Training,Training
+E004,Meera S,Application Engineering,Frontend Engineer,React,JavaScript,"React,JavaScript,HTML,CSS","React,JavaScript",Advanced,90,Project,Project X
+E005,Deepak L,Data Engineering,Data Engineer,SQL,Python,"SQL,Python,Spark","SQL,Python,Spark,Airflow",Beginner,38,Bench,No Project
+E006,Sri K,Application Engineering,Backend Engineer,Java,Spring,"Java,Spring,Docker","Java,Spring",Intermediate,60,Project,Project K
+E007,Prakash D,Cognitive Tech,AI Engineer,ML,Python,"ML,Python,NLP","ML,Python,NLP",Advanced,78,Bench,No Project
+E008,Rohit P,Application Engineering,Full Stack Engineer,Node.js,React,"Node.js,React,TypeScript","React,Node.js,TypeScript",Intermediate,62,Project,Project Y
+E009,Kavya R,Data Engineering,Data Engineer,Python,Spark,"Python,Spark,SQL","Python,Spark,SQL,Airflow",Beginner,40,Bench,No Project
+E010,Sahana M,Cognitive Tech,ML Engineer,Python,TensorFlow,"Python,TensorFlow,ML","Python,ML,TensorFlow",Intermediate,58,Project,Project C
+E011,Ashwin B,Application Engineering,Backend Engineer,Java,Spring,"Java,Spring,Hibernate","Java,Spring",Intermediate,61,Project,Project A
+E012,Divya S,Data Engineering,Data Engineer,SQL,Airflow,"SQL,Airflow,Python","SQL,Python,Spark,Airflow",Beginner,37,Bench,No Project
+E013,Vignesh R,Cognitive Tech,AI Engineer,Python,NLP,"Python,NLP,Transformers","Python,ML,NLP",Intermediate,56,Project,Project ML
+E014,Sruthi P,Application Engineering,Frontend Engineer,React,HTML,"React,HTML,CSS","React,JavaScript",Beginner,39,Project,Project UI
+E015,Harish V,Data Engineering,Data Engineer,Spark,Python,"Spark,Python,Hadoop","Python,Spark,SQL,Airflow",Advanced,85,Project,Project D
+E016,Ramya L,Cognitive Tech,ML Engineer,Python,ML,"Python,ML,PyTorch","Python,ML,TensorFlow",Intermediate,59,Project,Project AI
+E017,Dinesh K,Application Engineering,Backend Engineer,Node.js,Express,"Node.js,Express,MongoDB","Node.js,Express",Intermediate,52,Project,Project K
+E018,Aarti S,Data Engineering,Data Engineer,SQL,Spark,"SQL,Spark,Python","SQL,Python,Spark",Intermediate,63,Project,Project B
+E019,Kiran P,Cognitive Tech,AI Engineer,ML,Deep Learning,"ML,Deep Learning,Python","ML,Python,NLP",Advanced,90,Project,Project X
+E020,Bhuvan R,Application Engineering,Full Stack Engineer,React,Node.js,"React,Node.js,TypeScript","React,Node.js,Java",Beginner,32,Bench,No Project
+E021,Shalini T,Application Engineering,Frontend Engineer,JavaScript,React,"JavaScript,React,HTML,CSS","React,JavaScript",Intermediate,50,Project,Project UI
+E022,Sameer N,Data Engineering,Data Engineer,Hadoop,Spark,"Hadoop,Spark,Python","Python,Spark,Airflow",Intermediate,60,Project,Project D
+E023,Mohan S,Cognitive Tech,ML Engineer,TensorFlow,Python,"TensorFlow,Python,Deep Learning","Python,ML,TensorFlow",Beginner,34,Training,Training
+E024,Rekha L,Application Engineering,Backend Engineer,Spring,Java,"Spring,Java,MySQL","Java,Spring",Advanced,84,Project,Project A
+E025,Aravind P,Data Engineering,Data Engineer,Python,SQL,"Python,SQL,Hadoop","Python,Spark,SQL",Beginner,31,Bench,No Project
+E026,Neha J,Cognitive Tech,AI Engineer,NLP,Python,"NLP,Python,Transformers","ML,Python,NLP",Intermediate,61,Project,Project NLP
+E027,Sudhir R,Application Engineering,Full Stack Engineer,Node.js,React,"Node.js,React,Docker","React,Node.js,Java",Intermediate,54,Project,Project Y
+E028,Janani M,Data Engineering,Data Engineer,Airflow,Python,"Airflow,Python,SQL","SQL,Python,Spark,Airflow",Advanced,79,Project,Project B
+E029,Keshav D,Cognitive Tech,ML Engineer,ML,Python,"ML,Python,Statistics","Python,ML",Beginner,33,Training,No Project
+E030,Hema S,Application Engineering,Frontend Engineer,HTML,CSS,"HTML,CSS,JavaScript","React,JavaScript",Beginner,26,Bench,No Project
+E031,Vishal R,Data Engineering,Data Engineer,Spark,SQL,"Spark,SQL,Airflow","SQL,Python,Spark",Intermediate,53,Project,Project D
+E032,Pooja M,Cognitive Tech,AI Engineer,Python,ML,"Python,ML,TensorFlow","Python,ML,TensorFlow",Advanced,86,Project,Project AI
+E033,Manoj K,Application Engineering,Backend Engineer,Java,Spring,"Java,Spring,Microservices","Java,Spring",Intermediate,57,Project,Project K
+E034,Ragini S,Application Engineering,Full Stack Engineer,React,Node.js,"React,Node.js,Redux","React,Node.js,TypeScript",Intermediate,56,Project,Project A
+E035,Naveen T,Data Engineering,Data Engineer,Spark,Airflow,"Spark,Airflow,Python","Python,Spark,SQL",Advanced,88,Project,Project B
+E036,Harini R,Cognitive Tech,AI Engineer,NLP,Python,"NLP,Python,Transformers","ML,Python,NLP",Intermediate,64,Project,Project NLP
+E037,Surya P,Application Engineering,Backend Engineer,Node.js,Express,"Node.js,Express,Docker","Node.js,Express",Beginner,30,Bench,No Project
+E038,Lavanya M,Data Engineering,Data Engineer,Python,SQL,"Python,SQL,Airflow","Python,Spark,SQL",Intermediate,55,Project,Project D
+E039,Rajesh K,Cognitive Tech,ML Engineer,TensorFlow,Python,"TensorFlow,Python,Keras","Python,ML,TensorFlow",Beginner,34,Training,Training
+E040,Sindhu L,Application Engineering,Frontend Engineer,React,JavaScript,"React,JavaScript,HTML,CSS","React,JavaScript",Intermediate,51,Project,Project UI
+E041,Arjun S,Data Engineering,Data Engineer,SQL,Python,"SQL,Python,ETL","SQL,Python,Spark",Intermediate,61,Project,Project B
+E042,Kavitha R,Cognitive Tech,AI Engineer,ML,Deep Learning,"ML,Deep Learning,Python","ML,Python,NLP",Advanced,87,Project,Project X
+E043,Anand P,Application Engineering,Backend Engineer,Java,Spring,"Java,Spring,Microservices","Java,Spring",Intermediate,62,Project,Project A
+E044,Sneha V,Data Engineering,Data Engineer,Spark,SQL,"Spark,SQL,Python","Python,Spark,SQL",Beginner,29,Bench,No Project
+E045,Kumar B,Cognitive Tech,AI Engineer,Python,ML,"Python,ML,Statistics","Python,ML",Intermediate,52,Training,Training
+E046,Sravan M,Application Engineering,Frontend Engineer,JavaScript,React,"JavaScript,React,CSS","React,JavaScript",Advanced,79,Project,Project UI
+E047,Jyothi S,Data Engineering,Data Engineer,Python,Airflow,"Python,Airflow,SQL","SQL,Python,Spark,Airflow",Intermediate,58,Project,Project D
+E048,Balaji G,Cognitive Tech,AI Engineer,NLP,Python,"NLP,Python,LLMs","ML,Python,NLP",Intermediate,66,Project,Project NLP
+E049,Sindhuja P,Application Engineering,Full Stack Engineer,Node.js,React,"Node.js,React,MongoDB","React,Node.js",Beginner,33,Bench,No Project
+E050,Santosh L,Data Engineering,Data Engineer,Hadoop,Spark,"Hadoop,Spark,Python","Spark,SQL,Python",Advanced,93,Project,Project D
+E051,Preethi M,Cognitive Tech,ML Engineer,Python,Deep Learning,"Python,Deep Learning,TensorFlow","Python,ML,TensorFlow",Intermediate,61,Project,Project AI
+E052,Raj K,Application Engineering,Backend Engineer,Java,Spring,"Java,Spring,Docker","Java,Spring",Intermediate,55,Project,Project K
+E053,Swetha R,Data Engineering,Data Engineer,SQL,Python,"SQL,Python,Spark","Python,Spark,SQL",Beginner,28,Bench,No Project
+E054,Arun P,Cognitive Tech,AI Engineer,ML,Python,"ML,Python,OpenCV","ML,Python,NLP",Intermediate,63,Project,Project Vision
+E055,Monika J,Application Engineering,Frontend Engineer,React,HTML,"React,HTML,CSS","React,JavaScript",Intermediate,47,Project,Project UI
+E056,Vasanth K,Data Engineering,Data Engineer,Spark,ETL,"Spark,ETL,Python","Python,Spark,SQL",Advanced,90,Project,Project B
+E057,Shreya S,Cognitive Tech,AI Engineer,NLP,Python,"NLP,Python,Transformers","ML,Python,NLP",Beginner,31,Training,Training
+E058,Lokesh T,Application Engineering,Full Stack Engineer,React,Node.js,"React,Node.js,Redux","React,Node.js,Java",Intermediate,55,Project,Project Y
+E059,Srikanth R,Data Engineering,Data Engineer,Airflow,SQL,"Airflow,SQL,Python","Python,Spark,SQL,Airflow",Intermediate,57,Project,Project B
+E060,Haritha M,Cognitive Tech,ML Engineer,TensorFlow,Python,"TensorFlow,Python,Keras","Python,ML,TensorFlow",Intermediate,56,Project,Project AI
+E061,Manish S,Application Engineering,Backend Engineer,Node.js,Express,"Node.js,Express,SQL","Node.js,Express",Beginner,29,Bench,No Project
+E062,Aishwarya P,Data Engineering,Data Engineer,Python,Spark,"Python,Spark,SQL","Python,Spark,SQL",Intermediate,53,Project,Project D
+E063,Ajay K,Cognitive Tech,AI Engineer,ML,Python,"ML,Python,Deep Learning","ML,Python,NLP",Advanced,84,Project,Project X
+E064,Meghana R,Application Engineering,Frontend Engineer,JavaScript,React,"JavaScript,React,HTML,CSS","React,JavaScript",Intermediate,52,Project,Project UI
+E065,Sandeep M,Data Engineering,Data Engineer,SQL,ETL,"SQL,ETL,Python","SQL,Python,Spark",Beginner,30,Bench,No Project
+E066,Gayathri S,Cognitive Tech,AI Engineer,NLP,Python,"NLP,Python,Transformers","ML,Python,NLP",Intermediate,60,Project,Project NLP
+E067,Ravi P,Application Engineering,Backend Engineer,Java,Spring,"Java,Spring,Microservices","Java,Spring",Advanced,89,Project,Project A
+E068,Anu S,Data Engineering,Data Engineer,Spark,ETL,"Spark,ETL,Python","Python,Spark,SQL",Intermediate,56,Project,Project D
+E069,Vedha R,Cognitive Tech,ML Engineer,ML,Python,"ML,Python,Data Science","Python,ML,NLP",Beginner,33,Training,No Project
+E070,Nithish K,Application Engineering,Full Stack Engineer,React,Node.js,"React,Node.js,TypeScript","React,Node.js,Java",Intermediate,55,Project,Project Y
+E071,Varsha V,Data Engineering,Data Engineer,SQL,Hadoop,"SQL,HHadoop,Python","SQL,Python,Spark",Intermediate,57,Project,Project B
+E072,Shriram D,Cognitive Tech,AI Engineer,TensorFlow,Python,"TensorFlow,Python,Deep Learning","Python,ML,TensorFlow",Advanced,83,Project,Project AI
+E073,Meera T,Application Engineering,Frontend Engineer,HTML,CSS,"HTML,CSS,React","React,JavaScript",Beginner,29,Training,No Project
+E074,Kishore S,Data Engineering,Data Engineer,Airflow,Spark,"Airflow,Spark,Python","Python,Spark,SQL,Airflow",Intermediate,54,Project,Project B
+E075,Sahana R,Cognitive Tech,AI Engineer,NLP,Python,"NLP,Python,Transformers","ML,Python,NLP",Intermediate,62,Project,Project NLP
+E076,Harshitha P,Application Engineering,Full Stack Engineer,React,Node.js,"React,Node.js,Redux","React,Node.js",Intermediate,50,Project,Project A
+E077,Akash M,Data Engineering,Data Engineer,SQL,Python,"SQL,Python,Spark","SQL,Python,Spark",Beginner,26,Bench,No Project
+E078,Roja S,Cognitive Tech,AI Engineer,ML,Deep Learning,"ML,Deep Learning,Python","ML,Python,NLP",Intermediate,57,Project,Project AI
+E079,Sudhan P,Application Engineering,Backend Engineer,Node.js,Express,"Node.js,Express,Redis","Node.js,Express",Intermediate,54,Project,Project K
+E080,Keerthi L,Data Engineering,Data Engineer,Spark,Python,"Spark,Python,SQL","Python,Spark,SQL",Intermediate,49,Project,Project D
+E081,Sai Karthik,Cognitive Tech,ML Engineer,Python,ML,"Python,ML,Keras","Python,ML,TensorFlow",Advanced,88,Project,Project AI
+E082,Nivedha S,Application Engineering,Frontend Engineer,React,HTML,"React,HTML,CSS","React,JavaScript",Beginner,33,Bench,No Project
+E083,Gokul T,Data Engineering,Data Engineer,Airflow,ETL,"Airflow,ETL,Python","SQL,Python,Spark,Airflow",Intermediate,56,Project,Project B
+E084,Shalini R,Cognitive Tech,AI Engineer,NLP,Python,"NLP,Python,LLMs","ML,Python,NLP",Intermediate,63,Project,Project NLP
+E085,Vikram S,Application Engineering,Full Stack Engineer,Node.js,React,"Node.js,React,Docker","React,Node.js",Intermediate,55,Project,Project Y
+E086,Priya M,Data Engineering,Data Engineer,SQL,Python,"SQL,Python,Spark","Python,Spark,SQL",Advanced,82,Project,Project D
+E087,Jenifer L,Cognitive Tech,AI Engineer,ML,Deep Learning,"ML,Deep Learning,Python","ML,Python,NLP",Intermediate,48,Training,No Project
+E088,Navin S,Application Engineering,Backend Engineer,Java,Spring,"Java,Spring,Microservices","Java,Spring",Advanced,90,Project,Project A
+E089,Sreedevi P,Data Engineering,Data Engineer,Spark,Airflow,"Spark,Airflow,Python","Python,Spark,SQL,Airflow",Intermediate,55,Project,Project B
+E090,Rohith R,Cognitive Tech,AI Engineer,TensorFlow,Python,"TensorFlow,Python,Keras","Python,ML,TensorFlow",Intermediate,57,Project,Project AI
+E091,Bhavana S,Application Engineering,Frontend Engineer,React,JavaScript,"React,JavaScript,HTML","React,JavaScript",Intermediate,48,Project,Project UI
+E092,Karthika M,Data Engineering,Data Engineer,Python,SQL,"Python,SQL,ETL","Python,Spark,SQL",Beginner,27,Bench,No Project
+E093,Yuvaraj D,Cognitive Tech,AI Engineer,ML,Python,"ML,Python,OpenCV","ML,Python,NLP",Intermediate,62,Project,Project Vision
+E094,Sowmiya R,Application Engineering,Full Stack Engineer,React,Node.js,"React,Node.js,Redux","React,Node.js,Java",Intermediate,54,Project,Project A
+E095,Varun K,Data Engineering,Data Engineer,Spark,ETL,"Spark,ETL,Python","Python,Spark,SQL",Intermediate,59,Project,Project D
+E096,Devi S,Cognitive Tech,AI Engineer,NLP,Python,"NLP,Python,Transformers","ML,Python,NLP",Intermediate,61,Project,Project NLP
+E097,Raghu T,Application Engineering,Backend Engineer,Node.js,Express,"Node.js,Express,SQL","Node.js,Express",Intermediate,50,Project,Project K
+E098,Shreya L,Data Engineering,Data Engineer,SQL,Hadoop,"SQL,Hadoop,Python","SQL,Python,Spark",Intermediate,55,Project,Project B
+E099,Kavin S,Cognitive Tech,ML Engineer,ML,Python,"ML,Python,Statistics","Python,ML",Beginner,28,Training,No Project
+E100,Vaishnavi M,Application Engineering,Frontend Engineer,HTML,CSS,"HTML,CSS,React","React,JavaScript",Intermediate,42,Bench,No Project
